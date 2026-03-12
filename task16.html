@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lists, Tables, and Forms</title>
+</head>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: white;
+        padding: 20px;
+    }
+
+    h3 {
+        color: blue;
+    }
+
+    table {
+        width: 50%;
+        border-collapse: collapse;
+        margin-bottom: 20px;
+        margin-left: 50px;
+    }
+
+    table, th, td {
+        border: 1px solid #ccc;
+    }
+
+    th, td {
+        padding: 5px;
+        text-align: center;
+    }
+
+    th {
+        background-color: blueviolet;
+    }
+    form {
+        background-color: white;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+    label {
+        font-weight: bold;
+        display: inline-block;
+        width: 90px;
+        vertical-align: top;
+    }
+
+    input, textarea {
+        width: 70%;
+        padding: 8px;
+        margin: 0px 0 12px 0;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+    }
+    button {    
+        background-color: blue;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-left: 100px;
+    }
+
+    button:hover {
+        background-color: darkblue;
+    }
+
+    .form-container {
+        width: 600px;
+        border: 1px solid #ccc;
+        padding: 20px;
+        margin-left: 20px;
+    }
+
+</style>
+
+<body>
+    <h3>1. Create a list</h3>
+    <p>Steps to make a sandwich:</p>
+    <ol>
+        <li>Gather Ingredients</li>
+        <li>Spread the Condiments</li>
+        <li>Add the Fillings</li>
+        <li>Put the sandwich together</li>
+    </ol>
+     <hr>
+    <h3>2. Build a table</h3>
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Subject</th>
+            <th>Grade</th>
+        </tr>
+        <tr>
+            <td>John</td>
+            <td>Sarath</td>
+            <td>Mike</td>
+        </tr>
+        <tr>
+            <td>Math</td>
+            <td>Science</td>
+            <td>History</td>
+        </tr>
+        <tr>
+            <td>A</td>
+            <td>B+</td>
+            <td>C</td>
+        </tr>
+    </table>
+    <hr>
+
+    <h3>3. Create a Form</h3>
+<div class="form-container">
+    <h2>Contact us</h2>
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name"><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"><br>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="2"></textarea><br>
+
+        <button type="submit">Send message</button>
+    </form>
+</div>
+</body>
+</html>
